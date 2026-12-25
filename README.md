@@ -12,9 +12,9 @@
 
 ## Download UniMart
 
-[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK%20(Releases)-6246EA?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shriyanshshravana/UniMart/releases)
+[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK%20v1.0.0-6246EA?style=for-the-badge&logo=android&logoColor=white)](https://github.com/shriyanshshravana/UniMart/releases/download/v1.0.0/app-release.apk)
 
-Open the [GitHub Releases](https://github.com/shriyanshshravana/UniMart/releases) page to download `app-release.apk` from the **`v1.0.0`** release once published.
+Click the button above to download **`app-release.apk` (54.3 MB)** directly, or view release notes on the [v1.0.0 Release Page](https://github.com/shriyanshshravana/UniMart/releases/tag/v1.0.0).
 
 > You can also build the APK locally in minutes using the commands in [Build APK Yourself](#build-apk-yourself).
 
